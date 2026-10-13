@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/StartScene.unity
+    guid: 9b63c4777d592cc46ae0b03188901559
+  - enabled: 1
+    path: Assets/Scenes/MainNemu.unity
+    guid: 03863173a884b2f4e88328c6cfa57f20
   m_configObjects: {}

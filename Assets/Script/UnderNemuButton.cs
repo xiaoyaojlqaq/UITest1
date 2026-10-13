@@ -18,12 +18,6 @@ public class UnderNemuButton : MonoBehaviour, IPointerEnterHandler, IPointerExit
         rectTransform = GetComponent<RectTransform>();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
-
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (StartAnimationDirector.playableDirector.state == PlayState.Playing) return;

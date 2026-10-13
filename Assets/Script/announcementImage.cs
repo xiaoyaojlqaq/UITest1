@@ -23,13 +23,12 @@ public class announcementImage : MonoBehaviour,IPointerEnterHandler,IPointerExit
     public Image[] announcementImages;
 
     int chooseIndex;
-    // Start is called before the first frame update
-    void Start()
+
+    private void OnEnable()
     {
         chooseIndex = 0;
         InvokeRepeating("IndexChange", 3, 5);
     }
-
     void IndexChange()
     {
         images[chooseIndex].DOColor(originColor, 0.2f);

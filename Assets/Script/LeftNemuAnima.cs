@@ -12,7 +12,6 @@ public class LeftNemuAnima : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     public RectTransform rectTransform;
     RawImage rawImage;
     public float chooseScale;
-
     // Start is called before the first frame update
     void Start()
     {
@@ -21,7 +20,7 @@ public class LeftNemuAnima : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
 
     public void OnPointerEnter(PointerEventData eventData)
     {
-        if(StartAnimationDirector.playableDirector.state == PlayState.Playing) return;
+        if (StartAnimationDirector.playableDirector.state == PlayState.Playing) return;
         rectTransform.DOScale(chooseScale, 0.5f);
     }
 
@@ -29,4 +28,5 @@ public class LeftNemuAnima : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     {
         rectTransform.DOScale(1, 0.5f);
     }
+
 }
